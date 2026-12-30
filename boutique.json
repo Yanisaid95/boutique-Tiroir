@@ -209,13 +209,13 @@
    ],
    "fonctions": [
     "Fiche remplie à partir du message reçu",
-    "Recettes liées aux gâteaux",
-    "Liste de courses selon les commandes",
-    "Ventes par semaine, mois et année"
+    "Plusieurs gâteaux par commande",
+    "Catalogue de 41 gâteaux avec recettes",
+    "Liste de courses à cocher",
+    "Photos, portfolio, ventes et dépenses"
    ],
    "pour": "Vendre ses gâteaux depuis chez soi.",
    "donnees": "Tes commandes restent sur ce téléphone.",
-   "note": "Le nombre de commandes gratuites par mois est limité.",
    "images": [
     {
      "src": "images/commandine-1.webp",
@@ -223,7 +223,7 @@
     },
     {
      "src": "images/commandine-2.webp",
-     "texte": "Le livre de recettes"
+     "texte": "Le catalogue de gâteaux"
     },
     {
      "src": "images/commandine-3.webp",
@@ -239,6 +239,17 @@
     "commandine-tuto"
    ],
    "versions": [
+    {
+     "version": "V2.2",
+     "date": "2026-12-30",
+     "nouveautes": [
+      "Commandes en liste, en calendrier ou en frise, avec plusieurs gâteaux par commande.",
+      "Catalogue de 41 gâteaux avec recettes, liste de courses à cocher, photos de tes gâteaux, portfolio, dépenses et bilan de l'année."
+     ],
+     "zip": "zips/commandine-v2.2.zip",
+     "taille": 188279,
+     "controle": "30b9b8136a61c41534ccba3bbdc190aa25dc581002b802d5399ae789c26fb451"
+    },
     {
      "version": "v11",
      "date": "2026-12-27",
@@ -267,9 +278,9 @@
     "f0d294a945460cf2": "v10",
     "d7de1e7213302a2b": "V2.2",
     "d5a3a297e4cce542": "V2.1",
-    "7eb7cdb65df73f6b": "v9"
-   },
-   "bientot": true
+    "7eb7cdb65df73f6b": "v9",
+    "d02ee299175d7dc4": "V2.2"
+   }
   },
   {
    "id": "my-plants",
