@@ -1,0 +1,371 @@
+{
+ "format": 1,
+ "une": "charge",
+ "categories": [
+  "Sport",
+  "Travail",
+  "Maison"
+ ],
+ "applis": [
+  {
+   "id": "charge",
+   "nom": "Charge",
+   "teinte": "jonquille",
+   "categorie": "Sport",
+   "accroche": "Ton carnet de musculation qui calcule les poids.",
+   "description": [
+    "Tu entres ton record sur un mouvement, tu choisis une séance, et Charge te dit combien mettre sur la barre, disque par disque.",
+    "Tu suis ensuite tes séances, tes records et ta progression semaine après semaine."
+   ],
+   "fonctions": [
+    "Séances prêtes ou créées par toi",
+    "Poids et disques calculés tout seuls",
+    "Chrono For Time, AMRAP, EMOM et Tabata",
+    "Simulation Hyrox avec ton avance ou ton retard"
+   ],
+   "pour": "Musculation, CrossFit et Hyrox.",
+   "donnees": "Tes séances restent sur ce téléphone.",
+   "images": [
+    {
+     "src": "images/charge-1.webp",
+     "texte": "La séance du jour"
+    },
+    {
+     "src": "images/charge-2.webp",
+     "texte": "Le calcul des disques"
+    },
+    {
+     "src": "images/charge-3.webp",
+     "texte": "Le chrono"
+    },
+    {
+     "src": "images/charge-4.webp",
+     "texte": "Le suivi"
+    }
+   ],
+   "signes": [
+    "<title>Charge</title>",
+    "'charge.'+k"
+   ],
+   "versions": [
+    {
+     "version": "v3",
+     "date": "2026-12-25",
+     "nouveautes": [
+      "Simulation Hyrox, tuto en cartes, noms des exercices en anglais et en français."
+     ],
+     "zip": "zips/charge-v3.zip",
+     "taille": 170213,
+     "controle": "0b17a1827022c2ba7f37a2220ec6a03375df58312ad61b036dbd4c3ac3f33103"
+    }
+   ],
+   "icone": "icones/charge.webp",
+   "empreintes": {
+    "253f89880199f411": "v3"
+   }
+  },
+  {
+   "id": "ma-salle",
+   "nom": "Ma salle",
+   "teinte": "lilas",
+   "categorie": "Sport",
+   "accroche": "Ta séance à la salle, une machine après l'autre.",
+   "description": [
+    "Ma salle montre chaque machine avec un dessin, le poids à mettre et le temps de repos. Tu avances en touchant un seul bouton.",
+    "Elle peut lire les consignes à voix haute, pour ne pas garder les yeux sur l'écran."
+   ],
+   "fonctions": [
+    "Séance guidée pas à pas",
+    "Machines dessinées et expliquées",
+    "Repos minuté",
+    "Calendrier et suivi du poids"
+   ],
+   "pour": "Débuter ou reprendre la salle, sans se perdre.",
+   "donnees": "Tes séances restent sur ce téléphone.",
+   "images": [
+    {
+     "src": "images/ma-salle-1.webp",
+     "texte": "La prochaine séance"
+    },
+    {
+     "src": "images/ma-salle-2.webp",
+     "texte": "Un exercice guidé"
+    },
+    {
+     "src": "images/ma-salle-3.webp",
+     "texte": "Les machines"
+    },
+    {
+     "src": "images/ma-salle-4.webp",
+     "texte": "Le suivi du mois"
+    }
+   ],
+   "signes": [
+    "<title>Ma salle</title>",
+    "seances-salle-v1"
+   ],
+   "versions": [
+    {
+     "version": "v2",
+     "date": "2026-12-25",
+     "nouveautes": [
+      "Guide de démarrage, consignes à écouter et copie de tes séances."
+     ],
+     "zip": "zips/ma-salle-v2.zip",
+     "taille": 81639,
+     "controle": "1ee016966f67d13d96dfca857e4e7c8943e7c0283232e0f77706ec25052f8838"
+    }
+   ],
+   "icone": "icones/ma-salle.webp",
+   "empreintes": {
+    "0d0e3261dbdc5df8": "v2"
+   }
+  },
+  {
+   "id": "sac2frap",
+   "nom": "Sac2Frap",
+   "teinte": "ciel",
+   "categorie": "Sport",
+   "accroche": "Tes rounds au sac, avec les combos annoncés.",
+   "description": [
+    "Choisis boxe anglaise, pieds-poings ou Muay Thai, puis lance. Sac2Frap compte les rounds et annonce les combos à frapper, à l'écran et à la voix.",
+    "Tu peux aussi t'en servir comme simple minuteur de rounds."
+   ],
+   "fonctions": [
+    "Séances du débutant au pro",
+    "Combos à choisir ou à créer",
+    "Fiches des coups expliqués",
+    "Suivi de tes rounds"
+   ],
+   "pour": "S'entraîner seul au sac de frappe.",
+   "donnees": "Ton historique reste sur ce téléphone. Il ne part en ligne que si tu crées un profil avec un pseudo.",
+   "images": [
+    {
+     "src": "images/sac2frap-1.webp",
+     "texte": "L'accueil"
+    },
+    {
+     "src": "images/sac2frap-2.webp",
+     "texte": "Un combo pendant le round"
+    },
+    {
+     "src": "images/sac2frap-3.webp",
+     "texte": "La liste des combos"
+    },
+    {
+     "src": "images/sac2frap-4.webp",
+     "texte": "Les coups expliqués"
+    }
+   ],
+   "signes": [
+    "<title>Sac2Frap</title>",
+    "\"sac.\""
+   ],
+   "versions": [
+    {
+     "version": "v3.1",
+     "date": "2026-12-30",
+     "nouveautes": [
+      "L'écran Suivi s'affiche correctement tant qu'il n'y a pas encore de séance."
+     ],
+     "zip": "zips/sac2frap-v3.1.zip",
+     "taille": 4334977,
+     "controle": "f88903b97b743e79c6d835280a9ecb62709216ec1f1921557f42d40010846462"
+    },
+    {
+     "version": "v3",
+     "date": "2026-12-27",
+     "nouveautes": [
+      "Réglage rapide sur le côté, minuteur simple et création de séance en 4 étapes."
+     ],
+     "zip": "zips/sac2frap-v3.zip",
+     "taille": 4334849,
+     "controle": "898f719c57990a87a04245e0aeaaa5fa2b0d262ade96a55711488414d484f8d8"
+    },
+    {
+     "version": "v2",
+     "date": "2026-12-27",
+     "nouveautes": [
+      "Nouvelle interface."
+     ]
+    }
+   ],
+   "icone": "icones/sac2frap.webp",
+   "empreintes": {
+    "cc91668df07212b1": "v3",
+    "88348759d77b465c": "v2",
+    "3dd267f1e3bff3f1": "v3.1"
+   }
+  },
+  {
+   "id": "commandine",
+   "nom": "Commandine",
+   "teinte": "corail",
+   "categorie": "Travail",
+   "accroche": "Tes commandes de gâteaux, du message à la livraison.",
+   "description": [
+    "Colle le message d'un client : la fiche de commande se prépare toute seule. Tu vérifies, puis tu envoies la confirmation.",
+    "Commandine garde aussi tes recettes, prépare la liste de courses et fait le compte de tes ventes."
+   ],
+   "fonctions": [
+    "Fiche remplie à partir du message reçu",
+    "Recettes liées aux gâteaux",
+    "Liste de courses selon les commandes",
+    "Ventes par semaine, mois et année"
+   ],
+   "pour": "Vendre ses gâteaux depuis chez soi.",
+   "donnees": "Tes commandes restent sur ce téléphone.",
+   "note": "Le nombre de commandes gratuites par mois est limité.",
+   "images": [
+    {
+     "src": "images/commandine-1.webp",
+     "texte": "Les commandes à venir"
+    },
+    {
+     "src": "images/commandine-2.webp",
+     "texte": "Le livre de recettes"
+    },
+    {
+     "src": "images/commandine-3.webp",
+     "texte": "La liste de courses"
+    },
+    {
+     "src": "images/commandine-4.webp",
+     "texte": "Les ventes du mois"
+    }
+   ],
+   "signes": [
+    "<title>Commandine</title>",
+    "commandine-tuto"
+   ],
+   "versions": [
+    {
+     "version": "v11",
+     "date": "2026-12-27",
+     "nouveautes": [
+      "Suivi des ventes avec graphiques, livre de recettes et liste de courses."
+     ]
+    },
+    {
+     "version": "v10",
+     "date": "2026-12-27",
+     "nouveautes": [
+      "Version téléphone et version ordinateur."
+     ]
+    },
+    {
+     "version": "v9",
+     "date": "2026-12-25",
+     "nouveautes": [
+      "Tuto en cartes."
+     ]
+    }
+   ],
+   "icone": "icones/commandine.webp",
+   "empreintes": {
+    "72db1fdf45f2d860": "v11",
+    "f0d294a945460cf2": "v10",
+    "d7de1e7213302a2b": "V2.2",
+    "d5a3a297e4cce542": "V2.1",
+    "7eb7cdb65df73f6b": "v9"
+   },
+   "bientot": true
+  },
+  {
+   "id": "my-plants",
+   "nom": "My Plants",
+   "teinte": "menthe",
+   "categorie": "Maison",
+   "accroche": "Le carnet d'entretien de tes plantes.",
+   "description": [
+    "Ajoute tes plantes depuis un catalogue illustré de 181 espèces, puis note l'arrosage, l'engrais ou le rempotage en deux gestes.",
+    "Aucune alerte : la couleur montre quelles plantes attendent depuis longtemps, et c'est toi qui décides."
+   ],
+   "fonctions": [
+    "Fiche culture déjà remplie",
+    "Photos et couverture au choix",
+    "Planning et chiffres",
+    "Envies, boutures et anciennes plantes"
+   ],
+   "pour": "Tous ceux qui ont des plantes d'intérieur.",
+   "donnees": "Tes plantes et tes photos restent sur ce téléphone.",
+   "images": [
+    {
+     "src": "images/my-plants-1.webp",
+     "texte": "Le tableau de bord"
+    },
+    {
+     "src": "images/my-plants-2.webp",
+     "texte": "Les plantes par pièce"
+    },
+    {
+     "src": "images/my-plants-3.webp",
+     "texte": "La fiche d'une plante"
+    },
+    {
+     "src": "images/my-plants-4.webp",
+     "texte": "Le planning"
+    },
+    {
+     "src": "images/my-plants-5.webp",
+     "texte": "Le catalogue"
+    }
+   ],
+   "signes": [
+    "<title>My Plants</title>",
+    "CLE=\"my-plants\""
+   ],
+   "versions": [
+    {
+     "version": "v3.2",
+     "date": "2026-12-29",
+     "nouveautes": [
+      "Photos ou illustrations dans la liste, couverture au choix, photos plus nettes."
+     ],
+     "zip": "zips/my-plants-v3.2.zip",
+     "taille": 5238737,
+     "controle": "3111d84c2552d90a2dc21b9bd82163a54aa4ba96db091985b4e1d23ca3e6f025"
+    },
+    {
+     "version": "v3.1",
+     "date": "2026-12-28",
+     "nouveautes": [
+      "Création de tes propres types de lumière, substrat et toxicité."
+     ],
+     "zip": "zips/my-plants-v3.1.zip",
+     "taille": 5236634,
+     "controle": "6b08c7944cefc8ad2045c9c1e846b557dea547a23f54365b5a64e94b800d9433"
+    },
+    {
+     "version": "v3",
+     "date": "2026-12-28",
+     "nouveautes": [
+      "Planning, tableau de bord, pièces à créer et bilan en image."
+     ]
+    },
+    {
+     "version": "v2",
+     "date": "2026-12-28",
+     "nouveautes": [
+      "Nouveau logo et nouvelles couleurs."
+     ]
+    },
+    {
+     "version": "v1",
+     "date": "2026-12-28",
+     "nouveautes": [
+      "Première version."
+     ]
+    }
+   ],
+   "icone": "icones/my-plants.webp",
+   "empreintes": {
+    "7f481a24a7e84c5f": "v3.2",
+    "c1044d419682a356": "v3.1",
+    "060d63641a3618ea": "v3",
+    "fa7d1914069754cf": "v2",
+    "52bc513f24b658ac": "v1"
+   }
+  }
+ ]
+}
