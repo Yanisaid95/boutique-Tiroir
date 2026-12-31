@@ -210,7 +210,7 @@
    "fonctions": [
     "Fiche remplie à partir du message reçu",
     "Plusieurs gâteaux par commande",
-    "Catalogue de 41 gâteaux avec recettes",
+    "Catalogue de 41 gâteaux dessinés, avec recettes",
     "Liste de courses à cocher",
     "Photos, portfolio, ventes et dépenses"
    ],
@@ -218,19 +218,23 @@
    "donnees": "Tes commandes restent sur ce téléphone.",
    "images": [
     {
-     "src": "images/commandine-1.webp",
-     "texte": "Les commandes à venir"
+     "src": "images/commandine-v2.3-1.webp",
+     "texte": "Les commandes à venir, en frise"
     },
     {
-     "src": "images/commandine-2.webp",
+     "src": "images/commandine-v2.3-2.webp",
      "texte": "Le catalogue de gâteaux"
     },
     {
-     "src": "images/commandine-3.webp",
+     "src": "images/commandine-v2.3-3.webp",
+     "texte": "La fiche remplie depuis un message"
+    },
+    {
+     "src": "images/commandine-v2.3-4.webp",
      "texte": "La liste de courses"
     },
     {
-     "src": "images/commandine-4.webp",
+     "src": "images/commandine-v2.3-5.webp",
      "texte": "Les ventes du mois"
     }
    ],
@@ -239,6 +243,17 @@
     "commandine-tuto"
    ],
    "versions": [
+    {
+     "version": "V2.3",
+     "date": "2026-12-31",
+     "nouveautes": [
+      "Tous les gâteaux ont leur dessin, et le gâteau demandé dans un message est reconnu même mal écrit.",
+      "Nouveau logo, illustration au choix pour chaque recette, conseils de 7 recettes corrigés."
+     ],
+     "zip": "zips/commandine-v2.3.zip",
+     "taille": 2268487,
+     "controle": "59aae969fafd4eb4aea52fb53a8fe3df0e890e865f57bae7622b379d902a5483"
+    },
     {
      "version": "V2.2",
      "date": "2026-12-30",
@@ -272,14 +287,15 @@
      ]
     }
    ],
-   "icone": "icones/commandine.webp",
+   "icone": "icones/commandine-v2.3.webp",
    "empreintes": {
     "72db1fdf45f2d860": "v11",
     "f0d294a945460cf2": "v10",
     "d7de1e7213302a2b": "V2.2",
     "d5a3a297e4cce542": "V2.1",
     "7eb7cdb65df73f6b": "v9",
-    "d02ee299175d7dc4": "V2.2"
+    "d02ee299175d7dc4": "V2.2",
+    "18b6ebc2ecc5cdb5": "V2.3"
    }
   },
   {
